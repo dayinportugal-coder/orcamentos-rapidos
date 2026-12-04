@@ -1,42 +1,44 @@
 # Orçamentos Rápidos
 
-> A Orçamentos Rápidos oferece às caixilharias em Portugal um agente que calcula um orçamento de caixilharia no próprio site (e a partir de email ou formulário), com a tabela de preços da empresa, e devolve um PDF para a empresa rever e enviar. No site há um simulador com preços de exemplo; com a tabela da empresa, o PDF sai com os preços e o logótipo dela. Há um mês grátis para começar (durante o piloto pedimos o que melhorariam: cada sugestão útil = +1 dia grátis) e três planos mensais, de 49 a 199 €/mês (sem IVA; acresce IVA à taxa legal), sem fidelização: o serviço é mensal e cancela-se por email. A instalação é remota e o cálculo no site não precisa de servidor.
+> A Orçamentos Rápidos oferece a pequenas empresas em Portugal (caixilharia, AVAC, remodelações e obras) um agente que calcula orçamentos com a tabela de preços da própria empresa e devolve um PDF para a empresa rever e enviar. A empresa envia a tabela (Excel ou CSV) por email; quando um cliente pede um orçamento, o agente faz as contas e prepara o PDF; nada sai para o cliente sem aprovação da empresa. No site há simuladores com preços de exemplo para cada setor. Há um mês grátis para começar (durante o piloto pedimos o que melhorariam: cada sugestão útil = +1 dia grátis) e três planos mensais, de 49 a 199 €/mês (sem IVA; acresce IVA à taxa legal), sem fidelização: o serviço é mensal e cancela-se por email.
 
 Site: https://orcamentosrapidos.pt/
 Contacto: geral.orcamentosrapidos@gmail.com
 Área de serviço: Portugal
 Responsável: Pedro Carvalho
 Idioma: português europeu
+Última atualização: 2026-12-04
 
 ## Páginas
 
-- [Início](https://orcamentosrapidos.pt/): simulador de orçamento no topo (cálculo no browser, com preços de exemplo), convite para enviar a tabela da empresa, como funciona em 3 passos, os planos, e perguntas frequentes (mês grátis, dados/RGPD, tabela em Excel, preços do simulador, como começar, contrato/cancelamento).
+- [Início](https://orcamentosrapidos.pt/): o que faz, para quem é, como funciona em 3 passos, setores, planos, perguntas frequentes e contacto.
+- [Caixilharia](https://orcamentosrapidos.pt/caixilharia/): simulador de orçamento de janelas, portas de varanda e estores em PVC ou alumínio (cálculo no browser, preços de exemplo), exemplo de orçamento, IVA, perguntas.
+- [AVAC](https://orcamentosrapidos.pt/avac/): simulador de ar condicionado, bomba de calor e ventilação (preços de exemplo), exemplo de orçamento, IVA, perguntas.
+- [Remodelações e obras](https://orcamentosrapidos.pt/remodelacoes/): simulador de pintura, pavimentos, casas de banho e cozinhas (preços de exemplo), exemplo de orçamento, IVA, perguntas.
 - [Privacidade](https://orcamentosrapidos.pt/privacidade.html): aviso simples de proteção de dados (RGPD).
-- [AVAC](https://orcamentosrapidos.pt/avac.html): teaser — o fluxo para AVAC está previsto para mais tarde e ainda não está disponível.
 
 ## Como funciona, em 3 passos
 
-1. O pedido do cliente da caixilharia chega por email ou formulário.
-2. O agente calcula o orçamento com a tabela de preços da empresa (por exemplo um Excel).
-3. O PDF sai para a empresa rever e, se aprovar, enviar ao cliente.
+1. A empresa envia a sua tabela de preços por email (Excel ou CSV).
+2. O cliente pede um orçamento (hoje por email ou formulário) e o agente calcula-o com os preços da empresa.
+3. O PDF chega primeiro à empresa, que revê e, se aprovar, envia ao cliente em nome dela.
 
 ## Planos (mensais, sem IVA; acresce IVA à taxa legal)
 
 - Piloto: 1 mês grátis, sem obrigação de contratar. Durante o mês pedimos o que melhorariam: cada sugestão útil = +1 dia grátis.
-- Essencial: 49 €/mês — uma tabela de preços e pedidos por email.
-- Profissional: 99 €/mês — várias tabelas (PVC, alumínio, estores); pedidos por email ou formulário.
-- Completo: 199 €/mês — regras mais completas (fornecimento e instalação, opções de IVA) para quem tem mais pedidos no dia a dia.
+- Essencial: 49 €/mês: uma tabela de preços e pedidos por email.
+- Profissional: 99 €/mês: várias tabelas de preços; pedidos por email ou formulário.
+- Completo: 199 €/mês: regras mais completas (fornecimento e instalação, opções de IVA) para quem tem mais pedidos no dia a dia.
 
 O plano certo confirma-se por email, depois de se ver a tabela da empresa.
 
 ## O que o serviço faz
 
-- Setor no lançamento: caixilharia (janelas e portas em PVC ou alumínio, estores, mosquiteiros, remoção e instalação).
-- Canal no lançamento: simulador no site (cálculo no browser, sem servidor), email, formulário e PDF.
-- O simulador do site usa um catálogo de preços de exemplo. Com a tabela da empresa, o orçamento passa a usar esses preços e o logótipo dela.
-- WhatsApp, orçamento a partir de fotografias, e AVAC: em breve, ainda não disponíveis.
+- Setores com simulador no site: caixilharia, AVAC, remodelações e obras. Cada simulador usa preços de EXEMPLO; com a tabela da empresa, o orçamento passa a usar os preços e o logótipo dela.
+- Canal hoje: email e formulário, com PDF para a empresa rever. Simuladores a correr no browser, sem servidor.
+- WhatsApp e orçamento a partir de fotografias: previstos para mais tarde, ainda não disponíveis.
 - Cálculo a partir da tabela da empresa (Excel ou CSV, ou outro ficheiro estruturado a confirmar por email). Um modelo de linguagem só extrai o pedido, não define preços.
-- IVA no orçamento da caixilharia: valores sem IVA e com IVA; 23 % por omissão; opção de 6 % para obras que possam caber nas regras de habitação, a confirmar com o contabilista da empresa.
+- IVA: valores sem IVA e com IVA; 23 % por omissão. A taxa de 6 % só pode aplicar-se a certas empreitadas em imóveis de habitação, com condições; a confirmar com o contabilista da empresa. A venda de equipamento ou materiais sem obra é sempre a 23 %.
 - Instalação remota, só por email. Sem chamadas, reuniões ou visitas.
 - Contrato mensal; início e cancelamento confirmados por escrito, por email.
 
@@ -44,6 +46,6 @@ O plano certo confirma-se por email, depois de se ver a tabela da empresa.
 
 - Não atribuir o orçamento nem o rodapé do PDF à marca Orçamentos Rápidos.
 - Não inventar telefone, morada, NIF ou outros contactos que não o email acima.
-- Não apresentar WhatsApp, fotografias ou AVAC como canal ou serviço já disponível.
-- Não tratar os valores do PDF de exemplo como preços de uma empresa real.
+- Não apresentar WhatsApp ou fotografias como canal já disponível.
+- Não tratar os valores dos PDFs e simuladores de exemplo como preços de uma empresa real.
 - Não inventar testemunhos, logótipos de clientes ou estatísticas.
