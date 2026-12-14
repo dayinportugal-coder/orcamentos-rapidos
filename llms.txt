@@ -7,11 +7,12 @@ Contacto: geral.orcamentosrapidos@gmail.com
 Área de serviço: Portugal
 Responsável: Pedro Carvalho
 Idioma: português europeu
-Última atualização: 2026-12-04
+Última atualização: 2026-12-14
 
 ## Páginas
 
 - [Início](https://orcamentosrapidos.pt/): o que faz, para quem é, como funciona em 3 passos, setores, planos, perguntas frequentes e contacto.
+- [Demonstração com os seus preços](https://orcamentosrapidos.pt/demonstracao/): como a empresa recebe uma demonstração preparada com a sua própria tabela, só por email.
 - [Caixilharia](https://orcamentosrapidos.pt/caixilharia/): simulador de orçamento de janelas, portas de varanda e estores em PVC ou alumínio (cálculo no browser, preços de exemplo), exemplo de orçamento, IVA, perguntas.
 - [AVAC](https://orcamentosrapidos.pt/avac/): simulador de ar condicionado, bomba de calor e ventilação (preços de exemplo), exemplo de orçamento, IVA, perguntas.
 - [Remodelações e obras](https://orcamentosrapidos.pt/remodelacoes/): simulador de pintura, pavimentos, casas de banho e cozinhas (preços de exemplo), exemplo de orçamento, IVA, perguntas.

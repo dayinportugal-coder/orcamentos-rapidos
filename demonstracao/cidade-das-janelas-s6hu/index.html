@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exemplo preparado para Cidade das Janelas | Orçamentos Rápidos</title>
+  <meta name="description" content="Exemplo de orçamento preparado para Cidade das Janelas, com a gama que mostram no vosso site.">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#16191F">
+  <script>document.documentElement.className+=" js";</script>
+  <link rel="preload" href="/fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="/marca.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+  <header class="topo">
+    <div class="topo-in">
+      <a class="logo" href="/">Orçamentos Rápidos</a>
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir o menu"><span class="barras" aria-hidden="true"><i></i></span>Menu</button>
+      <nav class="menu-nav" id="menu-principal" aria-label="Principal">
+        <ul class="menu">
+          <li><a href="/">Início</a></li>
+          <li class="tem-sub">
+            <button type="button" class="sub-btn" aria-expanded="false" aria-controls="sub-setores">Setores <svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <ul class="submenu" id="sub-setores"><li><a href="/caixilharia/">Caixilharia<span class="sub-desc">Janelas, portas e estores</span></a></li><li><a href="/avac/">AVAC<span class="sub-desc">Ar condicionado e ventilação</span></a></li><li><a href="/remodelacoes/">Remodelações e obras<span class="sub-desc">Pintura, pavimentos, casas de banho</span></a></li></ul>
+          </li>
+          <li><a href="/#como-funciona">Como funciona</a></li>
+          <li><a href="/demonstracao/">Demonstração</a></li>
+          <li><a href="/#precos">Preços</a></li>
+          <li><a href="/#perguntas">Perguntas</a></li>
+          <li><a href="/#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo">
+    <p class="migalhas"><a href="/">Início</a> › Exemplo para Cidade das Janelas</p>
+    <section class="hero hero-min" aria-labelledby="titulo-principal">
+      <div class="hero-intro">
+        <h1 id="titulo-principal">Exemplo preparado para Cidade das Janelas</h1>
+        <p class="para-quem">Montámos este exemplo com a gama que mostram no vosso site: janelas em PVC e alumínio, instalação e troca de janelas. Mudem as medidas e vejam o orçamento na hora, como ficaria para um cliente vosso.</p>
+      </div>
+      <div class="hero-corpo">
+        <div class="simulador" id="simulador">
+          <noscript><p class="simulador-erro">Para ver o orçamento na hora, é preciso ter o JavaScript ligado. Se preferir, escreva-nos um email.</p></noscript>
+          <p id="simulador-erro" class="simulador-erro" hidden></p>
+
+          <ul id="lista-vaos" class="lista-vaos" aria-label="Vãos do orçamento"></ul>
+
+          <form id="form-vao" class="form-vao">
+            <div class="grelha">
+              <label>Tipo
+                <select name="tipo" id="tipo">
+                  <option value="batente">Janela de batente</option>
+                  <option value="correr">Janela de correr</option>
+                  <option value="porta">Porta de varanda</option>
+                  <option value="estore">Estore</option>
+                </select>
+              </label>
+              <label>Material
+                <select name="material" id="material">
+                  <option value="pvc">PVC</option>
+                  <option value="aluminio">Alumínio</option>
+                </select>
+              </label>
+              <label>Largura (cm)
+                <input type="number" name="largura" id="largura" inputmode="numeric" min="30" max="400" step="1" value="120" required>
+              </label>
+              <label>Altura (cm)
+                <input type="number" name="altura" id="altura" inputmode="numeric" min="30" max="400" step="1" value="140" required>
+              </label>
+              <label>Quantidade
+                <input type="number" name="quantidade" id="quantidade" inputmode="numeric" min="1" max="99" step="1" value="1" required>
+              </label>
+            </div>
+            <fieldset class="extras">
+              <legend>Extras</legend>
+              <label><input type="checkbox" name="vidroLowe"> Vidro duplo Low-E com árgon</label>
+              <label><input type="checkbox" name="estore"> Estore</label>
+              <label><input type="checkbox" name="instalacao"> Instalação</label>
+            </fieldset>
+          </form>
+          <p class="acoes-vao">
+            <button type="button" class="btn-sec" id="btn-adicionar">Adicionar outro vão</button>
+          </p>
+
+          <div id="resultado" class="resultado" aria-live="polite"></div>
+          <p class="acoes-pdf">
+            <button type="button" class="cta btn-pdf" id="btn-pdf">Descarregar orçamento em PDF</button>
+          </p>
+          <p class="nota">No diálogo de impressão, escolha «Guardar como PDF».</p>
+          <div class="convite-tabela">
+            <p>Este cálculo usou preços de exemplo. Quer o mesmo com a tabela da Cidade das Janelas?</p>
+            <a class="cta cta-tabela" href="mailto:geral.orcamentosrapidos@gmail.com?subject=Tabela%20de%20pre%C3%A7os%20%E2%80%94%20Cidade%20das%20Janelas&body=Ol%C3%A1%2C%0A%0AVi%20a%20demonstra%C3%A7%C3%A3o%20preparada%20para%20a%20Cidade%20das%20Janelas%20(https%3A%2F%2Forcamentosrapidos.pt%2Fdemonstracao%2Fcidade-das-janelas-s6hu%2F)%20e%20gostaria%20de%20a%20ter%20com%20a%20nossa%20tabela%20de%20pre%C3%A7os.%20Segue%20em%20anexo%20a%20tabela%20(Excel%20ou%20CSV).%0A%0AEmpresa%3A%20Cidade%20das%20Janelas%0ANome%3A%0A%0AObrigado%2C%0A">Enviar a nossa tabela — 1 mês grátis</a>
+            <p class="nota">Um mês grátis para começar. O serviço é mensal, sem fidelização, e cancela-se por email.</p>
+          </div>
+        </div>
+        <div class="ilustracao">
+        <svg viewBox="0 0 300 390" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="ilust-titulo">
+          <title id="ilust-titulo">Desenho de uma janela de alumínio de duas folhas, com estores laterais e reflexo no vidro</title>
+          <defs>
+            <linearGradient id="alu-frame" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#EEF2F6"/>
+              <stop offset="0.45" stop-color="#A8B2BE"/>
+              <stop offset="1" stop-color="#D5DCE4"/>
+            </linearGradient>
+            <linearGradient id="alu-side" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#D8DEE6"/>
+              <stop offset="0.5" stop-color="#8E99A6"/>
+              <stop offset="1" stop-color="#C5CDD6"/>
+            </linearGradient>
+            <linearGradient id="glass-pane" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#D7EEF2"/>
+              <stop offset="0.45" stop-color="#8BB8C4"/>
+              <stop offset="1" stop-color="#5E8A9A"/>
+            </linearGradient>
+            <linearGradient id="shutter" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#C9D2DB"/>
+              <stop offset="0.5" stop-color="#7E8894"/>
+              <stop offset="1" stop-color="#B4BEC8"/>
+            </linearGradient>
+          </defs>
+          <ellipse cx="150" cy="372" rx="108" ry="11" fill="#000" opacity="0.28"/>
+          <g transform="translate(10,50) rotate(-7 29 120)">
+            <rect x="0" y="0" width="58" height="244" rx="4" fill="url(#shutter)"/>
+            <g stroke="#5C656F" stroke-width="3.5" stroke-linecap="round" opacity="0.7">
+              <path d="M9 22h40M9 52h40M9 82h40M9 112h40M9 142h40M9 172h40M9 202h40M9 226h40"/>
+            </g>
+          </g>
+          <g transform="translate(232,54) rotate(6 29 120)">
+            <rect x="0" y="0" width="58" height="244" rx="4" fill="url(#shutter)"/>
+            <g stroke="#5C656F" stroke-width="3.5" stroke-linecap="round" opacity="0.7">
+              <path d="M9 22h40M9 52h40M9 82h40M9 112h40M9 142h40M9 172h40M9 202h40M9 226h40"/>
+            </g>
+          </g>
+          <rect x="72" y="36" width="156" height="270" rx="5" fill="url(#alu-frame)"/>
+          <rect x="84" y="50" width="132" height="240" fill="url(#glass-pane)"/>
+          <rect x="146" y="50" width="8" height="240" fill="url(#alu-side)"/>
+          <rect x="84" y="166" width="132" height="8" fill="url(#alu-side)"/>
+          <path d="M90 56l28 0 24 40-18 64-34-20z" fill="#F7FBFC" opacity="0.38"/>
+          <path d="M158 56l28 0 20 36-12 50-36-16z" fill="#F7FBFC" opacity="0.28"/>
+          <path d="M96 186l20 0 16 28-10 48-26-14z" fill="#F7FBFC" opacity="0.18"/>
+          <rect x="62" y="302" width="176" height="13" rx="2" fill="url(#alu-frame)"/>
+          <rect x="56" y="313" width="188" height="8" rx="2" fill="#6B7580"/>
+          <path d="M196 314l4 34h18l4-34z" fill="#7A868F"/>
+          <ellipse cx="209" cy="314" rx="14" ry="5" fill="#5C656F"/>
+          <path d="M209 314c-8-14-20-18-14-32 6 10 10 12 14 32z" fill="#5F8F8A"/>
+          <path d="M209 314c8-12 18-16 16-30-8 9-12 12-16 30z" fill="#8ED4CF"/>
+          <path d="M209 308c0-16 4-24 0-34-2 10-2 18 0 34z" fill="#6BA8A3"/>
+        </svg>
+      </div>
+      </div>
+    </section>
+
+    <section class="seccao" aria-labelledby="o-que-ve">
+      <h2 id="o-que-ve">O que está neste exemplo</h2>
+      <ul class="lista-simples">
+        <li><strong>Gama:</strong> janelas em PVC e alumínio, instalação e troca de janelas (cidade-das-janelas.com). Material no simulador: PVC e alumínio.</li>
+        <li><strong>Como o usa:</strong> o cliente envia as medidas, o agente calcula com os vossos preços e vocês revêem o PDF antes de o enviar.</li>
+      </ul>
+      <div class="caixa-iva">
+        <p><strong>Preços:</strong> o vosso site não mostra preços, por isso usamos <strong>preços de exemplo</strong> da Orçamentos Rápidos. Não são os da Cidade das Janelas. Com a vossa tabela, passam a ser os vossos.</p>
+      </div>
+    </section>
+
+    <section class="seccao" aria-labelledby="comecar">
+      <h2 id="comecar">Quer isto com a sua tabela?</h2>
+      <p class="historia">Responda ao nosso email com a vossa tabela de preços (Excel ou CSV). O primeiro mês é grátis, com +1 dia grátis por cada sugestão útil. Depois, de 49 a 199 €/mês + IVA, <strong>sem fidelização</strong>. Tudo por email, sem chamadas nem reuniões.</p>
+      <p><a class="cta" href="mailto:geral.orcamentosrapidos@gmail.com?subject=Tabela%20de%20pre%C3%A7os%20%E2%80%94%20Cidade%20das%20Janelas&body=Ol%C3%A1%2C%0A%0AVi%20a%20demonstra%C3%A7%C3%A3o%20preparada%20para%20a%20Cidade%20das%20Janelas%20(https%3A%2F%2Forcamentosrapidos.pt%2Fdemonstracao%2Fcidade-das-janelas-s6hu%2F)%20e%20gostaria%20de%20a%20ter%20com%20a%20nossa%20tabela%20de%20pre%C3%A7os.%20Segue%20em%20anexo%20a%20tabela%20(Excel%20ou%20CSV).%0A%0AEmpresa%3A%20Cidade%20das%20Janelas%0ANome%3A%0A%0AObrigado%2C%0A">Enviar a nossa tabela — 1 mês grátis</a></p>
+      <p class="nota">Recebeu este link porque o contacto da Cidade das Janelas é público no vosso site. Se não quiser receber mais emails nossos, basta responder «não».</p>
+    </section>
+  </main>
+  <footer class="rodape">
+    <div class="rodape-grid">
+      <div>
+        <p class="rodape-marca">Orçamentos Rápidos</p>
+        <p>Orçamentos em PDF, com os seus preços, para pequenas empresas em Portugal.</p>
+        <p>Pedro Carvalho | Orçamentos Rápidos<br><a href="mailto:geral.orcamentosrapidos@gmail.com">geral.orcamentosrapidos@gmail.com</a></p>
+      </div>
+      <nav aria-label="Setores">
+        <p class="rodape-t">Setores</p>
+        <ul><li><a href="/caixilharia/">Caixilharia</a></li><li><a href="/avac/">AVAC</a></li><li><a href="/remodelacoes/">Remodelações e obras</a></li></ul>
+      </nav>
+      <nav aria-label="Rodapé">
+        <p class="rodape-t">O serviço</p>
+        <ul>
+          <li><a href="/">Início</a></li>
+          <li><a href="/#como-funciona">Como funciona</a></li>
+          <li><a href="/demonstracao/">Demonstração</a></li>
+          <li><a href="/#precos">Preços</a></li>
+          <li><a href="/#perguntas">Perguntas</a></li>
+          <li><a href="/#contacto">Contacto</a></li>
+          <li><a href="/privacidade.html">Privacidade</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="rodape-fim">Tudo se trata por email. Não há chamadas, reuniões nem visitas.</p>
+  </footer>
+  <div id="folha-orcamento" class="folha-orcamento" hidden></div>
+  <div class="barra-total" id="barra-total" hidden role="status" aria-label="Total do orçamento">
+    <p class="barra-total-valor">Total c/IVA <strong id="barra-valor">—</strong></p>
+    <button type="button" class="cta barra-pdf" id="btn-pdf-barra">Descarregar PDF</button>
+  </div>
+  <script src="/js/catalogo-exemplo.js" defer></script>
+  <script src="/js/demo/cidade-das-janelas-s6hu.js" defer></script>
+  <script src="/js/calc.js" defer></script>
+  <script src="/js/simulador.js" defer></script>
+  <script src="/js/menu.js" defer></script>
+</body>
+</html>

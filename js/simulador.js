@@ -12,10 +12,14 @@
     aluminio: { serieJanela: "ALU-RPT", serieEstore: "EST-ALU-TERM-MAN", nome: "Alumínio" }
   };
 
+  var EMP = window.DEMO_EMPRESA || null;
+  var AVISO_PADRAO = "Preços de exemplo — com a sua tabela, o orçamento sai com os seus preços e o seu logótipo.";
+  var AVISO = (EMP && EMP.aviso) ? EMP.aviso : AVISO_PADRAO;
+
   function vaoNovo() {
     return {
       tipo: "batente",
-      material: "pvc",
+      material: (EMP && EMP.materiais && EMP.materiais[0]) || "pvc",
       larguraCm: 120,
       alturaCm: 140,
       quantidade: 1,
@@ -141,10 +145,10 @@
       orcamento_id: "ORC-DEMO",
       iva: { regime: "normal_23" },
       deslocacao: { zona: "A" },
-      observacoes: "Demonstração com preços de exemplo. Não é um orçamento de uma empresa real nem uma proposta comercial.",
+      observacoes: EMP ? "Exemplo preparado para " + EMP.nome + ". Não é um orçamento da empresa nem uma proposta comercial." : "Demonstração com preços de exemplo. Não é um orçamento de uma empresa real nem uma proposta comercial.",
       itens: itens,
       empresa: {
-        nome: "Demonstração — Orçamentos Rápidos",
+        nome: EMP ? "Exemplo para " + EMP.nome + " — Orçamentos Rápidos" : "Demonstração — Orçamentos Rápidos",
         email: "geral.orcamentosrapidos@gmail.com",
         area_servico: "Portugal"
       }
@@ -161,6 +165,11 @@
     var erroEl = document.getElementById("simulador-erro");
     if (!calc || !catalogo || !form || !lista || !resultado) return;
 
+    if (EMP && EMP.materiais && form.material) {
+      Array.prototype.slice.call(form.material.options).forEach(function (o) {
+        if (EMP.materiais.indexOf(o.value) === -1) o.parentNode.removeChild(o);
+      });
+    }
     var vaos = [vaoNovo()];
     var selecionado = 0;
 
@@ -249,7 +258,7 @@
         "<div><dt>IVA 23%</dt><dd>" + euro(orc.totais.iva_total) + "</dd></div>" +
         "<div class=\"total\"><dt>Total c/IVA</dt><dd>" + euro(orc.totais.total_c_iva) + "</dd></div>" +
         "</dl>" +
-        "<p class=\"aviso-exemplo\">Preços de exemplo — com a sua tabela, o orçamento sai com os seus preços e o seu logótipo.</p>";
+        "<p class=\"aviso-exemplo\">" + AVISO + "</p>";
       atualizarBarra(orc);
       preencherFolha(orc);
     }
@@ -282,7 +291,7 @@
       folha.innerHTML =
         "<header class=\"folha-cab\">" +
         "<p class=\"folha-marca\">Orçamentos Rápidos</p>" +
-        "<p class=\"folha-aviso\">Preços de exemplo — com a sua tabela, o orçamento sai com os seus preços e o seu logótipo. Este documento é uma demonstração, não uma proposta comercial de uma empresa real.</p>" +
+        "<p class=\"folha-aviso\">" + AVISO + " Este documento é uma demonstração, não uma proposta comercial de uma empresa real.</p>" +
         "<p>Data: " + escapeHtml(data) + " · Referência: " + escapeHtml(orc.orcamento_id) + "</p>" +
         "</header>" +
         "<h1>Orçamento de demonstração</h1>" +

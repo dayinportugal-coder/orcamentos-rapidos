@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /demonstracao/*/
 
 Sitemap: https://orcamentosrapidos.pt/sitemap.xml

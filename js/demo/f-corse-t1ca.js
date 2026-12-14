@@ -1,0 +1,8 @@
+/* Exemplo preparado para F. Corse — gerado a partir do catálogo de exemplo. */
+(function () {
+  var c = JSON.parse(JSON.stringify(window.CATALOGO_EXEMPLO));
+  c.meta.titulo = "Exemplo preparado para F. Corse";
+  c.regras.encomenda_minima_eur_s_iva = 0;
+  window.CATALOGO_EXEMPLO = c;
+  window.DEMO_EMPRESA = { nome: "F. Corse", materiais: ["aluminio"], aviso: "Preços de exemplo da Orçamentos Rápidos, não são os de F. Corse. Com a vossa tabela, o orçamento sai com os vossos preços e o vosso logótipo." };
+})();
